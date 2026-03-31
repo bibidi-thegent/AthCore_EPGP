@@ -1,0 +1,17 @@
+## Interface: 120000, 120001
+## Title: |cffFFD100Ath|rEPGP
+## Notes: Effort Points / Gear Points loot distribution system with guild sync.|n|cffFFD700/athepgp|r to open.
+## Author: Bibidi
+## Version: 1.1.0
+## IconTexture: Interface\AddOns\AthCore\Textures\AthIcon
+## SavedVariables: AthEPGPDB
+## OptionalDeps: AthCore
+## Category: Athenaeum
+
+Core.lua
+Comms.lua
+UI\MainFrame.lua
+UI\Standings.lua
+UI\History.lua
+UI\Controls.lua
+Init.lua
